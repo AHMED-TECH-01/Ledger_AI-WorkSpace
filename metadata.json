@@ -1,0 +1,6 @@
+{
+  "name": "LedgerAI Workspace",
+  "description": "Precision institutional financial compliance audits, automated document validation schedules, and unified staff workload analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
